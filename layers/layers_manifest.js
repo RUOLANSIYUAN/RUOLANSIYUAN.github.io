@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"openlayers","projectTitle":"New York","nextPermalink":2,"layers":[{"qgisId":"nynta_density_4dfeb78e_fe5e_40bf_9921_a61809133b53","permalink":"001","dataHash":"sha256:91f3ce750dedfb2bdde6ae572f053d54b487b618da904598515781a8908911a9","pbfHash":null,"pbfOptions":null,"outputKey":"Populationdensity_0"}]};
